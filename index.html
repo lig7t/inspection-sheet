@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Auto Care · Car detailing (design concept)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Hand detailing, washes, waxing, window tint and oil changes. A design concept with sample details.">
+<meta name="theme-color" content="#F7EAE7">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 30 30%22%3E%3Ccircle cx=%2215%22 cy=%2215%22 r=%2214%22 fill=%22%2315171A%22/%3E%3Cpath d=%22M15 6L17 13L24 15L17 17L15 24L13 17L6 15L13 13Z%22 fill=%22%23F2711C%22/%3E%3C/svg%3E">
+
+<link rel="stylesheet" href="css/motion.css">
+<script>(function(d){if(!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('mo');setTimeout(function(){if(!window.__qcMotion)d.classList.remove('mo')},2500)}})(document.documentElement)</script>
+<script defer src="js/vendor/gsap.min.js"></script>
+<script defer src="js/vendor/ScrollTrigger.min.js"></script>
+<script defer src="js/vendor/SplitText.min.js"></script>
+<script defer src="js/vendor/lenis.min.js"></script>
+<script defer src="js/motion.js"></script>
+<link rel="stylesheet" href="css/styles.css"></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+ <div class="wrap">
+  <a class="brand" href="#top" aria-label="Auto Care, home">
+   <svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="13.5" fill="none" stroke="#15171A" stroke-width="1.6"/><path d="M15 6L17 13L24 15L17 17L15 24L13 17L6 15L13 13Z" fill="#F2711C"/></svg>
+   Auto Care
+  </a>
+  <nav aria-label="Sections"><a href="#services">Services</a><a href="#how">How it works</a><a href="#booking">Book</a><a href="#visit">Visit</a></nav>
+  <div class="top-act"><a class="tel" href="tel:+15555550100">(555) 555-0100</a>
+  <a class="btn btn-go" href="#booking"><span class="dot" aria-hidden="true"></span>Book a detail</a></div>
+ </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" style="padding-top:clamp(24px,5vw,56px)">
+ <div class="wrap">
+  <div>
+   <p class="makes">Detailing <i>/</i> Wash &amp; wax <i>/</i> Window tint <span class="x"><i>/</i> Oil change</span></p>
+   <h1><span>Quick in.</span><span><em class="o">Clean</em> out.</span></h1>
+   <p class="lede">Hand washing, unhurried interiors and glass so clear you forget it&rsquo;s there. Leave your car with us on Main Street and come back to the one you first fell for.</p>
+   <div class="pill" id="heroPill"><a href="tel:+15555550100">Call<span class="num">&nbsp;(555) 555-0100</span></a><a class="b" href="#booking">Book a detail</a></div>
+   <div class="proof">
+    <div><strong>4.9★</strong><span>Sample<br>rating</span></div>
+    <div><strong>7 days</strong><span>Open Sundays<br>12–5 PM</span></div>
+    <div><strong>1 stop</strong><span>Detail, tint<br>&amp; oil change</span></div>
+   </div>
+  </div>
+  <figure class="sheet" style="margin:0">
+   <svg viewBox="0 0 800 460" role="img" aria-labelledby="carT">
+<title id="carT">Line drawing of a sedan, labelled like a diagram: interior, glass, paint, wheels and tires</title>
+<defs><linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><clipPath id="bodyClip"><path d="M44 236L40 214C38 198 44 182 62 172C80 164 122 159 202 152C250 121 292 98 342 93C392 89 452 89 488 93C522 101 550 124 578 146C642 154 702 161 738 173C756 181 764 197 764 215L762 236L672 236A52 52 0 0 0 568 236L232 236A52 52 0 0 0 128 236Z"/></clipPath></defs>
+<g transform="translate(0 110)">
+<ellipse class="shadow" cx="402" cy="276" rx="372" ry="7"/>
+<path class="gl" d="M226 149C262 124 298 106 342 102L388 101L388 148Z"/><path class="gl" d="M400 101L470 100C498 106 524 124 546 144L400 148Z"/>
+<path class="body" d="M44 236L40 214C38 198 44 182 62 172C80 164 122 159 202 152C250 121 292 98 342 93C392 89 452 89 488 93C522 101 550 124 578 146C642 154 702 161 738 173C756 181 764 197 764 215L762 236L672 236A52 52 0 0 0 568 236L232 236A52 52 0 0 0 128 236Z"/>
+<g clip-path="url(#bodyClip)"><rect class="sweep" x="0" y="60" width="150" height="200" transform="skewX(-20)"/></g>
+<path class="t" d="M62 180C200 168 420 160 738 178"/><path class="t" d="M236 216L566 216"/>
+<path class="d" d="M394 100L394 150L398 230M548 146C552 180 556 205 562 230M252 150C246 180 244 206 246 230"/>
+<rect class="d" x="316" y="168" width="24" height="5" rx="2.5"/><rect class="d" x="462" y="166" width="24" height="5" rx="2.5"/>
+<path class="d" d="M550 142C556 132 570 129 580 134L578 146Z"/>
+<path class="d" d="M700 168C720 170 738 176 750 186L728 191C716 185 706 178 700 168Z"/>
+<path class="d" d="M46 186C60 178 80 172 98 169L96 182C80 185 62 190 48 197Z"/>
+<path class="t" d="M724 222L758 222M44 222L118 222M600 166C640 160 680 160 720 166"/>
+<circle class="t" cx="226" cy="168" r="7"/>
+<circle class="tire" cx="180" cy="232" r="43"/><circle class="t" cx="180" cy="232" r="38"/><circle class="d" cx="180" cy="232" r="30"/><circle class="d" cx="180" cy="232" r="7"/><path class="cal" d="M192 208A27 27 0 0 1 205 221L199 224A21 21 0 0 0 189 214Z"/><path class="d" d="M177.5 223.4L176.2 203.2"/><path class="d" d="M182.5 223.4L183.8 203.2"/><path class="d" d="M187.4 226.9L206.2 219.5"/><path class="d" d="M189.0 231.7L208.5 226.7"/><path class="d" d="M187.1 237.5L199.9 253.1"/><path class="d" d="M183.0 240.5L193.9 257.5"/><path class="d" d="M177.0 240.5L166.1 257.5"/><path class="d" d="M172.9 237.5L160.1 253.1"/><path class="d" d="M171.0 231.7L151.5 226.7"/><path class="d" d="M172.6 226.9L153.8 219.5"/><circle class="t" cx="187.6" cy="221.5" r="2"/><circle class="t" cx="192.4" cy="236.0" r="2"/><circle class="t" cx="180.0" cy="245.0" r="2"/><circle class="t" cx="167.6" cy="236.0" r="2"/><circle class="t" cx="172.4" cy="221.5" r="2"/><circle class="tire" cx="620" cy="232" r="43"/><circle class="t" cx="620" cy="232" r="38"/><circle class="d" cx="620" cy="232" r="30"/><circle class="d" cx="620" cy="232" r="7"/><path class="cal" d="M632 208A27 27 0 0 1 645 221L639 224A21 21 0 0 0 629 214Z"/><path class="d" d="M617.5 223.4L616.2 203.2"/><path class="d" d="M622.5 223.4L623.8 203.2"/><path class="d" d="M627.4 226.9L646.2 219.5"/><path class="d" d="M629.0 231.7L648.5 226.7"/><path class="d" d="M627.1 237.5L639.9 253.1"/><path class="d" d="M623.0 240.5L633.9 257.5"/><path class="d" d="M617.0 240.5L606.1 257.5"/><path class="d" d="M612.9 237.5L600.1 253.1"/><path class="d" d="M611.0 231.7L591.5 226.7"/><path class="d" d="M612.6 226.9L593.8 219.5"/><circle class="t" cx="627.6" cy="221.5" r="2"/><circle class="t" cx="632.4" cy="236.0" r="2"/><circle class="t" cx="620.0" cy="245.0" r="2"/><circle class="t" cx="607.6" cy="236.0" r="2"/><circle class="t" cx="612.4" cy="221.5" r="2"/>
+<path class="spark" d="M362 50L365 60L375 63L365 66L362 76L359 66L349 63L359 60Z"/><path class="spark" d="M680 128L682 134L688 136L682 138L680 144L678 138L672 136L678 134Z"/>
+</g>
+<path class="ld ld-interior" d="M300 238L300 40"/><circle class="dot" cx="300" cy="238" r="5"/><path class="ld ld-glass" d="M470 234L470 40"/><circle class="dot" cx="470" cy="234" r="5"/><path class="ld ld-paint" d="M330 308L330 452"/><circle class="dot" cx="330" cy="308" r="5"/><path class="ld ld-wheels" d="M650 372L650 452"/><circle class="dot" cx="650" cy="372" r="5"/>
+</svg>
+   <p class="lbl l-int"><b>Interior</b>Vacuumed, shampooed, scented</p>
+   <p class="lbl l-gls"><b>Glass</b>Crystal clear, or tinted</p>
+   <p class="lbl l-pnt"><b>Paint</b>Hand washed &amp; waxed</p>
+   <p class="lbl l-whl"><b>Wheels &amp; tires</b>Degreased &amp; dressed</p>
+  </figure>
+ </div>
+</section>
+
+<section id="services">
+ <div class="wrap">
+  <div class="sec-head rv">
+   <div><p class="eyebrow"><b>.01</b>Services</p><h2 style="margin-top:18px">Everything<br>the car needs</h2></div>
+   <p>Inside, outside and under the hood, all beneath one roof. Every car arrives in its own condition, so we look before we quote, and we quote before we begin.</p>
+   <figure class="clip-photo"><svg class="clip" viewBox="0 0 22 58" aria-hidden="true"><path d="M6 40V10a5 5 0 0 1 10 0v36a8 8 0 0 1-16 0V14"/></svg><div class="ph-wrap"><img src="img/ph-bonnet.svg" width="480" height="600" loading="lazy" decoding="async" alt="Water beading on a freshly waxed bonnet (placeholder for the owner's photo)"></div><figcaption>Photo: water beading on bonnet</figcaption></figure>
+  </div>
+  <ul class="svc">
+   <li class="rv"><span class="n">01</span><h3>Full detail</h3><p>The whole car, inside and out, attended to without shortcuts. The one to book before a sale, after a long winter, or simply because it&rsquo;s overdue.</p><p class="signs">From <span class="ph">$[price]</span> · <span class="ph">[3–4 hrs]</span></p></li>
+   <li class="rv"><span class="n">02</span><h3>Interior detail</h3><p>Carpets lifted of their grit, seats shampooed, every vent and seam wiped clean, then a light, fresh scent to finish.</p><p class="signs">From <span class="ph">$[price]</span></p></li>
+   <li class="rv"><span class="n">03</span><h3>Wash &amp; hand wax</h3><p>A full hand wash, wheels and tires included, sealed beneath a coat of wax that deepens the color and sends the rain running.</p><p class="signs">From <span class="ph">$[price]</span></p></li>
+   <li class="rv"><span class="n">04</span><h3>Window tinting</h3><p>A cooler cabin, a little privacy and far less glare. We&rsquo;ll walk you through the shades your state allows.</p><p class="signs">From <span class="ph">$[price]</span></p></li>
+   <li class="rv"><span class="n">05</span><h3>Oil change</h3><p>Since the car is already with us, let us change the oil too: one visit, one wait, one less errand on the list.</p><p class="signs">From <span class="ph">$[price]</span></p></li>
+   <li class="rv"><span class="n">06</span><h3>Express wash</h3><p>An exterior wash and a quick pass with the vacuum, for the weeks between the bigger jobs.</p><p class="signs">From <span class="ph">$[price]</span></p></li>
+  </ul>
+  <p class="svc-foot">Not sure what it needs? Text us a photograph and we&rsquo;ll give you an honest answer.</p>
+ </div>
+</section>
+
+<section class="how" id="how">
+ <div class="wrap">
+  <div class="sec-head rv">
+   <div><p class="eyebrow"><b>.02</b>How it works</p><h2 style="margin-top:18px">Three steps,<br>no surprises</h2></div>
+   <p>Simple by design. Before anyone lays a hand on your car, you&rsquo;ll know the price and the hour it will be ready.</p>
+  </div>
+  <figure class="cabin" id="cabin" style="margin-top:0">
+   <svg id="cabinArt" viewBox="0 0 800 500" role="img" aria-labelledby="cabT">
+<title id="cabT">Line drawing of a car interior, labelled like a diagram: steering wheel and dash, seats, carpets</title>
+<g transform="translate(0 60)">
+<ellipse class="shadow cab-p cab-floor" cx="400" cy="346" rx="372" ry="6"/>
+<path class="t cab-p cab-floor" d="M40 344H760"/>
+<path class="gl cab-p cab-glass" d="M508 92L630 -14L744 -14L744 86C660 80 580 82 508 92Z"/>
+<path class="d cab-p cab-glass" d="M500 98L626 -16"/>
+<path class="d cab-p cab-column" d="M468 194L592 146M472 210L594 166"/>
+<path class="body cab-p cab-dash" d="M500 98C560 86 660 82 744 90L744 154L640 160C610 162 592 176 586 198L562 198C558 154 532 126 500 116Z"/>
+<rect class="d cab-p cab-dash" x="660" y="104" width="44" height="14" rx="3"/><path class="t cab-p cab-dash" d="M666 111H698M520 108C580 98 660 96 736 102"/>
+<path class="d cab-p cab-pedal" d="M652 160L668 250M656 254L684 248"/>
+<ellipse class="tire cab-p cab-wheel" cx="462" cy="200" rx="15" ry="64" transform="rotate(-22 462 200)"/>
+<ellipse class="t cab-p cab-wheel" cx="462" cy="200" rx="8" ry="54" transform="rotate(-22 462 200)"/>
+<ellipse class="cal cab-p cab-wheel" cx="462" cy="200" rx="6" ry="15" transform="rotate(-22 462 200)"/>
+<path class="body cab-p cab-seat" d="M182 272L124 90C120 74 130 62 146 60L174 58C190 58 200 68 202 82L244 266Z"/>
+<path class="t cab-p cab-seat" d="M152 96L200 262M180 92L224 260"/>
+<path class="body cab-p cab-seat" d="M120 44C116 22 128 10 148 10L176 10C194 10 202 24 198 42L196 50L122 52Z"/>
+<path class="d cab-p cab-seat" d="M144 52L146 60M174 52L176 58"/>
+<path class="body cab-p cab-seat" d="M170 290C170 270 186 262 210 262L382 258C402 258 412 270 410 288L406 302C404 310 396 314 386 314L192 316C178 316 170 308 170 296Z"/>
+<path class="t cab-p cab-seat" d="M196 286L396 282"/>
+<path class="d cab-p cab-rail" d="M204 316L198 336M376 314L382 336M180 336H404"/>
+<path class="t cab-p cab-mat" d="M420 344L442 330H650L670 344"/>
+<path class="spark cab-p cab-spark" d="M330 216L333 226L343 229L333 232L330 242L327 232L317 229L327 226Z"/><path class="spark cab-p cab-spark" d="M690 20L692 26L698 28L692 30L690 36L688 30L682 28L688 26Z"/>
+</g>
+<path class="ld cab-ld cab-ld-wheel" d="M439 202L439 40"/><circle class="dot cab-dot" cx="439" cy="202" r="5"/><path class="ld cab-ld cab-ld-seat" d="M300 346L300 470"/><circle class="dot cab-dot" cx="300" cy="346" r="5"/><path class="ld cab-ld cab-ld-floor" d="M540 390L540 470"/><circle class="dot cab-dot" cx="540" cy="390" r="5"/>
+</svg>
+   <p class="clbl c-whl"><b>Wheel &amp; dash</b>Wiped down, vents and all</p>
+   <p class="clbl c-seat"><b>Seats</b>Shampooed and dried</p>
+   <p class="clbl c-flr"><b>Carpets</b>Lifted of their grit</p>
+  </figure>
+  <div class="steps">
+   <div class="step rv"><span class="k">1</span><h3>Pick a time</h3><p>Call or text, tell us about the car, and tell us what&rsquo;s been bothering you about it.</p></div>
+   <div class="step rv"><span class="k">2</span><h3>Quick walk-around</h3><p>We walk around the car together, settle on the package and the price, and give you a time to come back.</p></div>
+   <div class="step rv"><span class="k">3</span><h3>Pick it up clean</h3><p>We&rsquo;ll tell you the moment it&rsquo;s ready. Look it over at your leisure before you pay.</p>
+    <div class="phone" aria-label="Example text message">
+     <p class="from">Example update</p>
+     <div class="row"><span>Interior</span><span class="g">Done</span></div>
+     <div class="row"><span>Wash &amp; wax</span><span class="g">Done</span></div>
+     <div class="row"><span>Ready for pickup</span><span class="r">4:30 PM</span></div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="wo-sec" id="booking" aria-labelledby="bk-title">
+ <div class="wrap">
+  <div class="sec-head rv">
+   <div><p class="eyebrow"><b>.03</b>Work order</p><h2 id="bk-title" style="margin-top:18px">Fill in<br>the sheet</h2></div>
+   <p>Choose the work, then the day, then the hour. Four short lines to fill in, and the bay is yours.</p>
+  </div>
+  <div class="bk-card" id="bkCard">
+   <div class="wo-head"><span class="wo-title">Work order</span><span class="wo-no">No. <span id="woNo">WO-0000</span></span><span class="wo-shop">Auto Care, 123 Main St</span></div>
+   <p class="bk-demo" role="note"><b>Demo: nothing is sent.</b> Call or text to book for real: <a href="tel:+15555550100">(555)&nbsp;555-0100</a></p>
+   <noscript><p class="bk-main">The booking demo needs JavaScript. Call <a href="tel:+15555550100">(555)&nbsp;555-0100</a> or text the same number to book.</p></noscript>
+   <div class="bk-grid" id="bkFlow" hidden>
+    <aside class="bk-side" aria-label="Booking steps">
+     <p class="wo-cc" aria-hidden="true">Carbon copy</p>
+     <ol class="bk-steps">
+      <li><button type="button" class="bk-step" data-go="1" aria-current="step"><span class="bk-n" aria-hidden="true">1</span><span class="bk-t"><span class="bk-l">Service</span><span class="bk-v" data-sum="service">Not chosen yet</span></span></button></li>
+      <li><button type="button" class="bk-step" data-go="2" disabled><span class="bk-n" aria-hidden="true">2</span><span class="bk-t"><span class="bk-l">Date</span><span class="bk-v" data-sum="date">Not chosen yet</span></span></button></li>
+      <li><button type="button" class="bk-step" data-go="3" disabled><span class="bk-n" aria-hidden="true">3</span><span class="bk-t"><span class="bk-l">Time</span><span class="bk-v" data-sum="time">Not chosen yet</span></span></button></li>
+      <li><button type="button" class="bk-step" data-go="4" disabled><span class="bk-n" aria-hidden="true">4</span><span class="bk-t"><span class="bk-l">Details</span><span class="bk-v" data-sum="details">Not filled in yet</span></span></button></li>
+     </ol>
+     <p class="bk-side-note">Times shown are samples. The shop confirms every booking by text.</p>
+    </aside>
+    <form class="bk-main" id="bkForm" novalidate autocomplete="on">
+     <p class="sr" id="bkLive" aria-live="polite"></p>
+     <fieldset class="bk-pane" data-pane="1">
+      <legend><span class="bk-h" tabindex="-1">Which detail?</span></legend>
+      <p class="bk-sub">One service per booking. Prices are confirmed once we&rsquo;ve seen the car.</p>
+      <figure class="wo-car" id="woCar" data-z="" aria-hidden="true" style="margin-left:0">
+       <svg viewBox="30 80 750 200"><path class="z-paint" d="M44 236L40 214C38 198 44 182 62 172C80 164 122 159 202 152C250 121 292 98 342 93C392 89 452 89 488 93C522 101 550 124 578 146C642 154 702 161 738 173C756 181 764 197 764 215L762 236L672 236A52 52 0 0 0 568 236L232 236A52 52 0 0 0 128 236Z"/><path class="z-hood" d="M578 146C642 154 702 161 738 173C756 181 764 197 764 215L736 212C704 186 646 168 580 160Z"/><path class="z-glass" d="M226 149C262 124 298 106 342 102L388 101L388 148Z"/><path class="z-glass" d="M400 101L470 100C498 106 524 124 546 144L400 148Z"/><path class="z-int" d="M436 148L424 116C422 109 426 105 432 105L442 105C448 105 451 110 449 116L452 148Z"/><circle class="z-wheels" cx="180" cy="232" r="43"/><circle class="z-wheels" cx="620" cy="232" r="43"/><circle class="rim" cx="180" cy="232" r="24"/><circle class="rim" cx="620" cy="232" r="24"/></svg>
+       <figcaption>Shaded: the parts of the car this service covers.</figcaption>
+      </figure>
+      <div class="bk-tiles bk-svc">
+       <label class="tile"><input type="radio" name="service" value="full"><span class="t-name">Full detail</span><span class="t-meta"><span class="pr">from <span class="ph">$[price]</span></span><span>about 4 hrs</span></span></label>
+       <label class="tile"><input type="radio" name="service" value="interior"><span class="t-name">Interior detail</span><span class="t-meta"><span class="pr">from <span class="ph">$[price]</span></span><span>about 2&frac12; hrs</span></span></label>
+       <label class="tile"><input type="radio" name="service" value="wax"><span class="t-name">Wash &amp; hand wax</span><span class="t-meta"><span class="pr">from <span class="ph">$[price]</span></span><span>about 1&frac12; hrs</span></span></label>
+       <label class="tile"><input type="radio" name="service" value="tint"><span class="t-name">Window tint</span><span class="t-meta"><span class="pr">from <span class="ph">$[price]</span></span><span>about 2 hrs</span></span></label>
+       <label class="tile"><input type="radio" name="service" value="oil"><span class="t-name">Oil change</span><span class="t-meta"><span class="pr">from <span class="ph">$[price]</span></span><span>about 45 min</span></span></label>
+       <label class="tile"><input type="radio" name="service" value="express"><span class="t-name">Express wash</span><span class="t-meta"><span class="pr">from <span class="ph">$[price]</span></span><span>about 30 min</span></span></label>
+      </div>
+     </fieldset>
+     <fieldset class="bk-pane" data-pane="2" hidden>
+      <legend><span class="bk-h" tabindex="-1">Which day?</span></legend>
+      <p class="bk-sub">The next two weeks. Sundays run from noon to five.</p>
+      <div class="bk-dates" id="bkDates"></div>
+     </fieldset>
+     <fieldset class="bk-pane" data-pane="3" hidden>
+      <legend><span class="bk-h" tabindex="-1">What time?</span></legend>
+      <p class="bk-sub" id="bkTimeSub">Times that would run past closing are left out.</p>
+      <div class="bk-tiles bk-times" id="bkTimes"></div>
+     </fieldset>
+     <fieldset class="bk-pane" data-pane="4" hidden>
+      <legend><span class="bk-h" tabindex="-1">Who&rsquo;s coming in?</span></legend>
+      <p class="bk-sub">Just enough for the shop to recognise you and the car.</p>
+      <div class="bk-fields">
+       <div class="fld"><label for="bkName">Your name</label><input id="bkName" name="name" type="text" autocomplete="name" spellcheck="false" placeholder="Maria Santos…" aria-describedby="bkNameErr"><p class="fld-err" id="bkNameErr"></p></div>
+       <div class="fld"><label for="bkPhone">Mobile number</label><input id="bkPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(555) 555-0142…" aria-describedby="bkPhoneErr"><p class="fld-err" id="bkPhoneErr"></p></div>
+       <div class="fld wide"><label for="bkCar">Car make &amp; model</label><input id="bkCar" name="car" type="text" autocomplete="off" spellcheck="false" placeholder="2019 Honda CR-V…" aria-describedby="bkCarErr"><p class="fld-err" id="bkCarErr"></p></div>
+       <div class="fld wide"><label for="bkNote">Anything we should know? <small>(optional)</small></label><textarea id="bkNote" name="note" autocomplete="off" rows="3" placeholder="Dog hair in the back, a coffee stain on the passenger side…"></textarea></div>
+      </div>
+     </fieldset>
+     <div class="bk-pane bk-done" data-pane="5" hidden>
+      <div class="ticket">
+       <p class="wo-stamp stamp" aria-hidden="true">Scheduled</p>
+       <div class="tk-main">
+        <h3 class="bk-h" tabindex="-1">You&rsquo;re on the sheet.</h3>
+        <p class="tk-for">Booked for <b id="tkName"></b></p>
+        <p class="tk-note">Demo booking: nothing was sent. Text it to the shop to make it real.</p>
+       </div>
+       <div class="wo-perf" aria-hidden="true"></div>
+       <div class="wo-stub">
+        <p>Customer stub · keep this</p>
+        <dl class="tk-rows"><dt>Service</dt><dd id="tkSvc"></dd><dt>Date</dt><dd id="tkDate"></dd><dt>Time</dt><dd id="tkTime"></dd><dt>Car</dt><dd id="tkCar"></dd><dt>Ref</dt><dd id="tkRef">WO-0000</dd></dl>
+       </div>
+      </div>
+      <div class="bk-acts">
+       <a class="bk-btn pri" id="tkSms" href="sms:+15555550100">Text this to the shop</a>
+       <a class="bk-btn" href="tel:+15555550100">Call the shop</a>
+       <button type="button" class="bk-btn" id="tkIcs">Add to calendar (.ics)</button>
+       <button type="button" class="bk-btn lnk" id="bkAgain">Start a new booking</button>
+      </div>
+     </div>
+     <div class="bk-foot" id="bkFoot">
+      <p class="bk-msg" id="bkMsg" role="alert"></p>
+      <button type="button" class="bk-btn" id="bkBack" disabled>Back</button>
+      <button type="submit" class="bk-btn pri" id="bkNext">Choose a date</button>
+     </div>
+    </form>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="proof">
+ <div class="wrap">
+  <p class="eyebrow rv"><b>.04</b>From our customers</p>
+  <div class="pr-head"><p class="big-claim rv" style="margin-top:28px">The car you<br>bought, back.<small style="margin-bottom:clamp(48px,7vw,96px)">Spilled coffee, dog hair, a winter&rsquo;s worth of road salt, the quiet archaeology of the back seat. Local drivers bring us the evidence and leave with a car they&rsquo;re proud to park out front.</small></p>
+  <figure class="clip-photo l"><svg class="clip" viewBox="0 0 22 58" aria-hidden="true"><path d="M6 40V10a5 5 0 0 1 10 0v36a8 8 0 0 1-16 0V14"/></svg><div class="ph-wrap"><img src="img/ph-cabin.svg" width="480" height="600" loading="lazy" decoding="async" alt="A hand with a microfibre cloth wiping a car cabin (placeholder for the owner's photo)"></div><figcaption>Photo: microfibre in cabin</figcaption></figure></div>
+  <div class="quotes">
+   <figure class="quote slot rv"><span class="stars" aria-hidden="true">★★★★★</span><p>A review about an interior detail.</p><figcaption>Sample review</figcaption></figure>
+   <figure class="quote slot rv"><span class="stars" aria-hidden="true">★★★★★</span><p>A review about fast turnaround or friendly service.</p><figcaption>Sample review</figcaption></figure>
+   <figure class="quote slot rv"><span class="stars" aria-hidden="true">★★★★★</span><p>A review about tint or wax results.</p><figcaption>Sample review</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section id="visit">
+ <div class="wrap">
+  <div class="sec-head rv"><div><p class="eyebrow"><b>.05</b>Visit</p><h2 style="margin-top:18px">123<br>Main St</h2></div><p>Unit 2, a few steps off the town square. Pull in, hand us the keys, and get on with your day.</p></div>
+  <div class="visit-grid">
+   <div class="rv">
+    <p class="addr">Unit 2, Your Town</p>
+    <p>Your State 00000 · <a href="tel:+15555550100">(555) 555-0100</a></p>
+    <a class="map" href="https://www.google.com/maps" target="_blank" rel="noopener" aria-label="Open Google Maps">
+     <svg viewBox="0 0 480 300" aria-hidden="true"><path class="rd" d="M250 0V300M280 0V300"/><path class="rd" d="M0 96H250M280 96H480M0 124H250M280 124H480"/><path class="rd2" d="M280 222H480M280 238H480"/><path class="cl" d="M265 0V300M0 110H480"/>
+     <text x="300" y="88">FIRST AVE</text><text x="300" y="214">SECOND AVE</text><text transform="translate(242 290) rotate(-90)">MAIN ST</text>
+     <rect class="lot" x="292" y="140" width="70" height="60"/><circle class="pin" cx="300" cy="170" r="9"/>
+     <path class="ld" d="M300 170L350 150H366"/><text class="call" x="370" y="154">123 · UNIT 2</text></svg>
+     <span>Get directions <i class="arr" aria-hidden="true">→</i></span></a>
+   </div>
+   <div class="rv">
+    <ul class="hours" aria-label="Opening hours">
+     <li><span>Monday</span><span>9 AM – <span class="ph">7 PM</span></span></li>
+     <li><span>Tuesday</span><span>9 AM – <span class="ph">7 PM</span></span></li>
+     <li><span>Wednesday</span><span>9 AM – <span class="ph">7 PM</span></span></li>
+     <li><span>Thursday</span><span>9 AM – <span class="ph">7 PM</span></span></li>
+     <li><span>Friday</span><span>9 AM – <span class="ph">7 PM</span></span></li>
+     <li><span>Saturday</span><span>9 AM – <span class="ph">7 PM</span></span></li>
+     <li><span>Sunday</span><span>12 – 5 PM</span></li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="final" id="book">
+ <div class="wrap">
+  <p class="eyebrow" style="color:#9A968F"><b style="color:var(--signal)">.06</b>Book</p>
+  <h2 style="margin-top:22px">Your car,<br><span class="o">clean</span> by<br>the weekend.</h2>
+  <div class="side">
+  <p>Send us a text with the car, the service you have in mind and a day that suits you. We&rsquo;ll reply with a price and a time. If you&rsquo;d rather talk it through, simply call.</p>
+  <div class="pill pill-dark"><a href="tel:+15555550100">Call</a><a class="b" href="sms:+15555550100?body=Hi%2C%20I%27d%20like%20to%20book%20a%20detail.%20Car%3A%20%20%20Service%3A%20%20%20Day%3A%20">Text to book</a></div>
+  <div class="what">
+   <p><b>Worth having to hand:</b> the make and model, and roughly when you&rsquo;d like it back.</p>
+   <p><b>Torn between packages?</b> Send a photograph of the car and we&rsquo;ll recommend the one it actually needs.</p>
+  </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <span>© 2026 Auto Care · 123 Main St, Your Town</span>
+  <a href="tel:+15555550100">(555) 555-0100</a>
+ </div>
+</footer>
+
+<nav class="bar off" aria-label="Quick actions"><a href="tel:+15555550100">Call</a><a class="b" href="#booking">Book a detail</a></nav>
+<script>
+// floating call/book bar: shows once the hero pill scrolls away, hides over the work order (#booking) and the final #book
+(function(){var b=document.querySelector('.bar'),h=document.getElementById('heroPill'),t=[document.getElementById('booking'),document.getElementById('book')];if(!b||!h||!('IntersectionObserver' in window)){if(b)b.classList.remove('off');return}
+var hv=true,tv=[false,false];function u(){b.classList.toggle('off',hv||tv[0]||tv[1])}
+new IntersectionObserver(function(e){hv=e[0].isIntersecting||e[0].boundingClientRect.top>0;u()}).observe(h);
+t.forEach(function(el,i){if(el)new IntersectionObserver(function(e){tv[i]=e[0].isIntersecting;u()}).observe(el)})})();
+// hours: mark today's row (shop time)
+(function(){var d=new Intl.DateTimeFormat('en-US',{weekday:'long',timeZone:'America/New_York'}).format(new Date());document.querySelectorAll('.hours li').forEach(function(li){if(li.firstElementChild&&li.firstElementChild.textContent===d){li.classList.add('is-today');li.setAttribute('aria-current','date')}})})();
+</script>
+<script src="js/booking.js" defer></script>
+</body>
+</html>

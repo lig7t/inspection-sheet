@@ -1,0 +1,86 @@
+/* "Inspection sheet" motion styles
+   Pairs with js/motion.js. html.mo is set by a head script (full motion only) and
+   removed by motion.js or by a 2.5 s failsafe, so nothing stays hidden without JS.
+   The hero H1 and lede are never hidden (LCP rule). */
+
+/* pre-JS: only the drawing's strokes, labels and header wait for JS */
+.mo .sheet svg > g, .mo .sheet .ld, .mo .sheet .dot, .mo .lbl, .mo .top { opacity: 0 }
+
+/* header: sticky so it can hide on scroll down / return on scroll up */
+.top { position: sticky; top: 0; background: var(--paper); will-change: transform }
+
+/* nav: ruled underline drawn left to right; active section stays ruled */
+.top nav a { position: relative; padding: 4px 0 }
+.top nav a::after { content: ""; position: absolute; left: 0; right: 0; bottom: -2px; height: 1.5px; background: var(--ink);
+  transform: scaleX(0); transform-origin: left; transition: transform .45s cubic-bezier(.2,.7,.2,1) }
+.top nav a:hover::after, .top nav a:focus-visible::after, .top nav a.is-active::after { transform: scaleX(1) }
+.top nav a.is-active { color: var(--ink) }
+
+/* header Book: a small pen tick draws in on hover */
+.top .btn .pen { width: 14px; height: 12px; margin-left: -2px; fill: none; stroke: var(--signal); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round }
+.top .btn .pen path { stroke-dasharray: 20; stroke-dashoffset: 20; transition: stroke-dashoffset .35s ease }
+.top .btn:hover .pen path, .top .btn:focus-visible .pen path { stroke-dashoffset: 0 }
+
+/* hero H1: ruled underline drawn after paint (decoration only) */
+.hero h1 span { position: relative; width: fit-content }
+.hero h1 span::after { content: ""; position: absolute; left: 0; right: 0; bottom: .02em; height: max(3px, .035em); background: var(--signal);
+  transform: scaleX(0); transform-origin: left; transition: transform .8s cubic-bezier(.16,1,.3,1) }
+.hero h1.ruled span::after { transform: scaleX(1) }
+.hero h1.ruled span:nth-child(2)::after { transition-delay: .15s }
+
+/* Call | Book pill: halves split 2 px, Book half gets a #E05A00 underline */
+.pill a, .bar a { transition: background-color .2s ease, transform .25s cubic-bezier(.34,1.56,.64,1), box-shadow .25s ease }
+.pill:hover a:first-child { transform: translateX(-2px) }
+.pill:hover a.b { transform: translateX(2px); box-shadow: inset 0 -3px 0 var(--accent) }
+.pill a:active, .bar a:active { transform: scale(.97) }
+
+/* floating bar springs up */
+.bar { transition: transform .55s cubic-bezier(.34,1.56,.64,1), opacity .3s ease }
+
+/* leader labels: tick + hover nudge */
+.lbl { cursor: default; transition: color .2s ease }
+.lbl b { display: flex; align-items: center; gap: 6px }
+.l-int b, .l-pnt b, .l-whl b { justify-content: flex-end }
+.lbl .tick { width: 13px; height: 11px; flex: none; fill: none; stroke: var(--signal); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round }
+.lbl:hover b, .lbl.is-on b { color: var(--signal-ink) }
+
+/* services: orange leader draws across the row; row highlight from the hero labels */
+.svc li { position: relative }
+.svc li::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: var(--signal);
+  transform: scaleX(0); transform-origin: left; transition: transform .5s cubic-bezier(.2,.7,.2,1) }
+.svc li:hover::after, .svc li:focus-within::after, .svc li.is-hl::after { transform: scaleX(1) }
+.svc li.is-hl { background: rgba(242,113,28,.08) }
+.svc li.is-hl h3 { color: var(--signal-ink) }
+
+/* how: hand-drawn orange ring around each step number */
+.step .k { position: relative; overflow: visible }
+.step .k .ring { position: absolute; left: -9px; top: -9px; width: 76px; height: 76px; fill: none; stroke: var(--signal); stroke-width: 2.2; stroke-linecap: round; pointer-events: none }
+
+/* visit: today's hours row gets an orange margin tick; directions arrow nudges up-right */
+.hours li { position: relative }
+.hours li.today { font-weight: 600 }
+.hours li.today::before { content: ""; position: absolute; left: -18px; top: 50%; width: 12px; height: 7px; margin-top: -6px;
+  border: solid var(--signal); border-width: 0 0 2.5px 2.5px; transform: rotate(-45deg) }
+.map .arr { display: inline-block; font-style: normal; transition: transform .3s cubic-bezier(.34,1.56,.64,1) }
+.map:hover .arr, .map:focus-visible .arr { transform: translate(3px,-3px) rotate(-45deg) }
+
+/* booking end moment: stamp ink blur is animated by JS; keep the stamp transformable */
+#booking .stamp { transform-origin: 50% 50%; will-change: transform }
+
+/* reduced motion: no transforms on hover either, colours only */
+@media (prefers-reduced-motion: reduce) {
+  .pill a, .bar a, .map .arr, .svc li::after, .hero h1 span::after, .top nav a::after { transition-property: background-color, color, box-shadow, opacity !important }
+  .pill:hover a, .map:hover .arr { transform: none !important }
+  .svc li:hover::after, .svc li.is-hl::after, .top nav a::after { transform: scaleX(1) }
+  .svc li::after { opacity: 0; transition: opacity .3s }
+  .svc li:hover::after, .svc li.is-hl::after { opacity: 1 }
+  .top nav a::after { opacity: 0; transition: opacity .3s }
+  .top nav a:hover::after, .top nav a.is-active::after { opacity: 1 }
+}
+
+/* pre-JS (continued): pill + proof fade up; Lenis owns smooth scrolling when present */
+.mo .hero .pill, .mo .hero .proof { opacity: 0 }
+html.lenis { scroll-behavior: auto }
+.clbl b { display: flex; align-items: center; gap: 6px }
+.clbl .tick { width: 13px; height: 11px; flex: none; fill: none; stroke: var(--signal); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round }
+.hero h1 span:first-child::after { display: none } /* rule only the punchline; line 1 would collide at .92 leading */
